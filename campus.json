@@ -1,0 +1,30 @@
+{
+  "nodes": [
+    {"name": "Main Gate", "x": 0, "y": 0},
+    {"name": "Admin Block", "x": 2, "y": 4},
+    {"name": "Library", "x": 5, "y": 5},
+    {"name": "Cafeteria", "x": 8, "y": 3},
+    {"name": "Computer Lab", "x": 6, "y": 8},
+    {"name": "Auditorium", "x": 10, "y": 7},
+    {"name": "Sports Complex", "x": 12, "y": 2},
+    {"name": "Playground", "x": 4, "y": -2},
+    {"name": "Science Lab", "x": 7, "y": 10},
+    {"name": "Parking Lot", "x": -2, "y": 1}
+  ],
+  "edges": [
+    {"from": "Main Gate", "to": "Admin Block", "cost": 5},
+    {"from": "Main Gate", "to": "Playground", "cost": 3},
+    {"from": "Main Gate", "to": "Parking Lot", "cost": 2},
+    {"from": "Admin Block", "to": "Library", "cost": 3},
+    {"from": "Admin Block", "to": "Cafeteria", "cost": 6},
+    {"from": "Library", "to": "Computer Lab", "cost": 4},
+    {"from": "Library", "to": "Cafeteria", "cost": 6},
+    {"from": "Computer Lab", "to": "Auditorium", "cost": 4},
+    {"from": "Cafeteria", "to": "Auditorium", "cost": 5},
+    {"from": "Cafeteria", "to": "Sports Complex", "cost": 4},
+    {"from": "Computer Lab", "to": "Science Lab", "cost": 3},
+    {"from": "Science Lab", "to": "Auditorium", "cost": 4},
+    {"from": "Playground", "to": "Cafeteria", "cost": 7},
+    {"from": "Parking Lot", "to": "Admin Block", "cost": 5}
+  ]
+}
